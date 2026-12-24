@@ -51,6 +51,20 @@
 - 做文本分析时，每个小节导出一行 JSON，保留讲次、标题、起始秒数、来源链接、正文和 Markdown 锚点。可以搜索“英雄”在不同讲次中的语境。
 - 做阅读材料时，按主题编写[导图源稿](快速导图.mindmap.md)和提纲。精编版再把人物、情节和能支持的观点排在一起，22 处引文可以用脚本逐页核对。
 
+## 分次上传视频（维护者）
+
+视频分批补录。仓库首页的文字和 PDF 可以独立使用，`git lfs pull` 只能拉取已经提交指针的视频。下面的脚本在保有原始 MP4 的工作区运行，使用 Python 3.11+、Git LFS 和有写入权限的 GitHub 账号。请在干净的 `main` 分支操作，`origin` 使用本仓库 HTTPS 地址。已登录的 GitHub CLI 可以提供认证，也可使用 Git 配置的凭据。
+
+~~~sh
+python3 scripts/upload_videos.py --status
+python3 scripts/upload_videos.py --only 02 03 05
+python3 scripts/upload_videos.py
+~~~
+
+第一条只查询 GitHub LFS 对象，第二条只处理选定讲次，第三条依次处理全部讲次。每讲先核对清单中的文件大小与 SHA-256，再上传缺少的对象。GitHub 确认接收后，脚本单独提交并推送该讲的指针，视频随即能在分支中找到。已收到对象但缺少指针时，重跑会补交指针。
+
+**进度按整讲保存。** 按 Ctrl+C 可随时暂停，重跑同一命令会跳过已发布的讲次。GitHub LFS 的普通上传中途断开时，当前未完成的 MP4 要从头传。若网络在提交后断开，重跑会先尝试推送上次留下的一条视频提交。遇到远端分支更新时，先同步本地分支。
+
 ## 在本地复现
 
 视频约 1.58 GB，由 Git LFS 管理。只读文字、PDF 和导图时，先跳过视频下载。下面的命令在仓库根目录运行，Python 需要 3.11 或更新版本，核心脚本只用标准库。
@@ -76,7 +90,7 @@ for line in Path('build/sections.jsonl').read_text(encoding='utf-8').splitlines(
 PY
 ~~~
 
-需要校对画面时，安装 FFmpeg（含 ffprobe）。只取第六讲可执行 `git lfs pull --include="assets/5-*.mp4"`。完整校验需要取回全部视频。
+需要校对画面时，安装 FFmpeg（含 ffprobe）。只取第六讲可执行 `git lfs pull --include="assets/5-*.mp4"`。完整校验需要本地备齐全部十讲视频。
 
 ~~~sh
 git lfs pull

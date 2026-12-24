@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .venv/
 .DS_Store
+
+# Local source videos are published individually by scripts/upload_videos.py.
+/assets/*.mp4
