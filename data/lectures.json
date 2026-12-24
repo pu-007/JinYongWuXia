@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01",
+    "title": "《射雕英雄传》中的爱情（上）",
+    "url": "http://tv.cctv.com/2010/04/14/VIDE1355517929775524.shtml",
+    "video": "assets/1-孔庆东看武侠小说-《射雕英雄传》中的爱情（上）.mp4",
+    "raw": "assets/1-孔庆东看武侠小说-《射雕英雄传》中的爱情（上）_sentences.txt",
+    "transcript": "节目原稿/01-《射雕英雄传》中的爱情（上）.md",
+    "duration_s": 2310.863,
+    "bytes": 132408582,
+    "video_sha256": "b69db63c0fd3a83341406b1b3b92e7d910bcd6ba865bcd79d9795a339ef9e0a8",
+    "raw_sha256": "c87b166bc0bc971fb06624ae2ae0d203b74486b198094fc65eea424bb12b2a1e"
+  },
+  {
+    "id": "02",
+    "title": "《射雕英雄传》中的爱情（下）",
+    "url": "http://tv.cctv.com/2010/04/15/VIDE1355517930523536.shtml",
+    "video": "assets/1-孔庆东看武侠小说-《射雕英雄传》中的爱情（下）.mp4",
+    "raw": "assets/1-孔庆东看武侠小说-《射雕英雄传》中的爱情（下）_sentences.txt",
+    "transcript": "节目原稿/02-《射雕英雄传》中的爱情（下）.md",
+    "duration_s": 2315.176,
+    "bytes": 132681620,
+    "video_sha256": "1b36029aa354cb3bc0a82ed89704193276fb5f63284054564d03356491931296",
+    "raw_sha256": "bbd21b5cfe487d825e20e252965084770e967d4048e224e2fb5fa8be0e694653"
+  },
+  {
+    "id": "03",
+    "title": "金庸小说的情爱世界",
+    "url": "https://www.youtube.com/watch?v=ZsLf3dUD4K8",
+    "video": "assets/2-孔庆东看武侠与金庸小说-金庸小说的情爱世界.mp4",
+    "raw": "assets/2-孔庆东看武侠与金庸小说-金庸小说的情爱世界_sentences.txt",
+    "transcript": "节目原稿/03-金庸小说的情爱世界.md",
+    "duration_s": 2511.331,
+    "bytes": 205382805,
+    "video_sha256": "5e77439f4ffd64c1861c4f71c03f4f86fd810fae22743861c735fb082c9919d3",
+    "raw_sha256": "f62855a3378dcafee09faa5945e6aa35cb1f6fbd244b339ec1e8e21483701004"
+  },
+  {
+    "id": "04",
+    "title": "金庸小说的奇情怪恋",
+    "url": "https://www.youtube.com/watch?v=jrJBAelvHqA",
+    "video": "assets/3-孔庆东看武侠与金庸小说-金庸小说的奇情怪恋.mp4",
+    "raw": "assets/3-孔庆东看武侠与金庸小说-金庸小说的奇情怪恋_sentences.txt",
+    "transcript": "节目原稿/04-金庸小说的奇情怪恋.md",
+    "duration_s": 2515.0,
+    "bytes": 186353236,
+    "video_sha256": "b9aa5a52907323e9aad07bf2858d92fcacc85156a6db16fe7f9936f0c30a5e5d",
+    "raw_sha256": "4b5abe182a0570e9d5ff703e4907c8e8dea91a7d303d6d131817e59d9b16ee06"
+  },
+  {
+    "id": "05",
+    "title": "金庸小说中的悲剧爱情",
+    "url": "https://www.youtube.com/watch?v=OYfTPO5ILYI&list=PLM-XT4q4n2gHOBuLOP1LdDsVf_LD_w2ut&index=9",
+    "video": "assets/4-孔庆东看武侠与金庸小说-金庸小说中的悲剧爱情.mp4",
+    "raw": "assets/4-孔庆东看武侠与金庸小说-金庸小说中的悲剧爱情_sentences.txt",
+    "transcript": "节目原稿/05-金庸小说中的悲剧爱情.md",
+    "duration_s": 2090.68,
+    "bytes": 166607141,
+    "video_sha256": "bc8d1751ca81c3194c10fadd52d08529612fa112ed1543fc08c2421d151d3c4b",
+    "raw_sha256": "2565585d15d4565d14af0335daba2b63142c3ad8bb6153bd1a6a5f39b7eea492"
+  },
+  {
+    "id": "06",
+    "title": "金庸小说中的武功（上）",
+    "url": "https://www.youtube.com/watch?v=uIdkOHfxXHE",
+    "video": "assets/5-孔庆东看武侠与金庸小说-金庸小说中的武功（上）.mp4",
+    "raw": "assets/5-孔庆东看武侠与金庸小说-金庸小说中的武功（上）_sentences.txt",
+    "transcript": "节目原稿/06-金庸小说中的武功（上）.md",
+    "duration_s": 2475.572,
+    "bytes": 192667107,
+    "video_sha256": "688e1288a7bdf5aa4e3a823bb0ec6b54aaa4edec0f872a3e4f66403417766b74",
+    "raw_sha256": "d8e341e279b8fac123e1e4deb5651824ff4addf3d132dff434c1ddc898a605eb"
+  },
+  {
+    "id": "07",
+    "title": "金庸小说中的武功（下）",
+    "url": "https://www.youtube.com/watch?v=yY3GuVzxg_E",
+    "video": "assets/6-孔庆东看武侠与金庸小说-金庸小说中的武功（下）.mp4",
+    "raw": "assets/6-孔庆东看武侠与金庸小说-金庸小说中的武功（下）_sentences.txt",
+    "transcript": "节目原稿/07-金庸小说中的武功（下）.md",
+    "duration_s": 2454.535,
+    "bytes": 194218840,
+    "video_sha256": "aeccf48703405b2790a4ea978ac5844faa2acbdea0a74a803933dd26dbe571d0",
+    "raw_sha256": "78604579bef5c88b591072a1b2c0814791e11ea0d2e2290a628676e685b67488"
+  },
+  {
+    "id": "08",
+    "title": "金庸小说中的侠义",
+    "url": "https://www.bilibili.com/video/BV1eREu6wE38/",
+    "video": "assets/7-金庸小说中的侠义.mp4",
+    "raw": "assets/7-金庸小说中的侠义_sentences.txt",
+    "transcript": "节目原稿/08-金庸小说中的侠义.md",
+    "duration_s": 2596.903,
+    "bytes": 54661536,
+    "video_sha256": "b68b7fe19e5414f1b4c823471bafc899085fad26c231ac9c214dadf7447fe7b6",
+    "raw_sha256": "2d60ae3f664627321a5717f9bcec676f9daa4696a84c96282f78591bef3c6288"
+  },
+  {
+    "id": "09",
+    "title": "《射雕英雄传》的文化魅力",
+    "url": "https://tv.cctv.com/2010/04/14/VIDE1355517937398633.shtml",
+    "video": "assets/8-孔庆东看武侠小说-《射雕英雄传》的文化魅力.mp4",
+    "raw": "assets/8-孔庆东看武侠小说-《射雕英雄传》的文化魅力_sentences.txt",
+    "transcript": "节目原稿/09-《射雕英雄传》的文化魅力.md",
+    "duration_s": 2364.923,
+    "bytes": 135270811,
+    "video_sha256": "5a3a147fa4e77ae72c4b927197a154ac193d166283d81c3fe42cf207b405dc29",
+    "raw_sha256": "9b8e4ec31c25c34e9c05eddc7333497bc44e861a48fffa7126659d70591d3148"
+  },
+  {
+    "id": "10",
+    "title": "武侠小说中的侠义",
+    "url": "https://www.youtube.com/watch?v=3K_JBMcmm8E",
+    "video": "assets/9-孔庆东看武侠与金庸小说-武侠小说中的侠义.mp4",
+    "raw": "assets/9-孔庆东看武侠与金庸小说-武侠小说中的侠义_sentences.txt",
+    "transcript": "节目原稿/10-武侠小说中的侠义.md",
+    "duration_s": 2491.687,
+    "bytes": 175492556,
+    "video_sha256": "61536476269bbbd73edf7c81fce0fc724532252bb1b962d0195a159536fe5256",
+    "raw_sha256": "32798dc06c2b54c0f185f84fe289e326f4d34f609fab379f5bfe693a61c07447"
+  }
+]
