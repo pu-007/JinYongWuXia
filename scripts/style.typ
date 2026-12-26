@@ -9,4 +9,4 @@
 #show heading.where(level: 2): set block(above: 11pt, below: 5pt)
 #show heading.where(level: 3): set block(above: 7pt, below: 4pt)
 #show quote: set text(fill: rgb("9c3923"))
-#outline(title: [目录], depth: 2)
+#outline(title: [目录], depth: 3)

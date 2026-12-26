@@ -19,8 +19,15 @@ def check():
 
     book = pages("金庸与武侠小说·通识课复习资料.pdf")
     exam = pages("金庸与武侠小说·期末复习精编.pdf")
-    if len(book) != 104 or len(exam) != 8:
-        raise ValueError("核对原版页码")
+    open_book = pages("金庸与武侠小说·开卷预测题库.pdf")
+    open_text = "".join(open_book)
+    required = ("东邪、西毒、南帝、北丐、中神通", "人物和作品快速索引", "五行")
+    if len(book) != 104 or len(exam) != 8 or len(open_book) < 10:
+        raise ValueError("核对原版页码与开卷题库篇幅")
+    if any(token not in open_text for token in required):
+        raise ValueError("开卷题库缺少预期导航内容")
+    if "<a id=" in open_text or "href=\"" in open_text:
+        raise ValueError("开卷题库有未清理的 HTML 锚点")
     source = md("期末复习精编.md")
     citations = re.findall(r"(\d+) 页(?:\*\*)?　[“「](.+)[”」]$", source, re.M)
     if len(citations) != 22:
@@ -28,17 +35,20 @@ def check():
     for number, quote in citations:
         if quote not in book[int(number) - 1] or not any(quote in p for p in exam):
             raise ValueError((number, quote))
-    print("原版 104 页、8 页，22 处引文核对通过")
+    print(f"原版 104 页、短版 8 页、开卷版 {len(open_book)} 页，22 处短版引文核对通过")
 
 
-def render(stem, contents):
+def render(stem, contents, output=None):
     template = (ROOT / "scripts/style.typ").read_text(encoding="utf-8")
     body = subprocess.check_output(
         ["pandoc", "-f", "markdown-raw_html", "-t", "typst"], input=contents.encode()
     ).decode()
     source = BUILD / (stem + ".typ")
     source.write_text(template + "\n" + body, encoding="utf-8")
-    subprocess.run(["typst", "compile", str(source)], check=True)
+    command = ["typst", "compile", str(source)]
+    if output is not None:
+        command.append(str(output))
+    subprocess.run(command, check=True)
 
 
 def print_editions():
@@ -56,6 +66,11 @@ def print_editions():
             chapters.append(f"### {minute:02}:{second:02}　{s['title']}\n\n{s['text']}")
     render("十讲合订本", "\n\n".join(chapters))
     render("期末复习精编", md("期末复习精编.md"))
+    render(
+        "开卷预测题库",
+        md("开卷预测题库.md"),
+        ROOT / "金庸与武侠小说·开卷预测题库.pdf",
+    )
 
 
 if __name__ == "__main__":
